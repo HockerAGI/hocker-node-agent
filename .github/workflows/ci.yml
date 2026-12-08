@@ -39,6 +39,9 @@ jobs:
       - name: Test
         run: npm test
 
+      - name: Branch cleanup guard tests
+        run: node --test tests/cleanup-merged-branches.test.mjs
+
       - name: Build
         run: npm run build
 
