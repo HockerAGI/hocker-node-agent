@@ -1,0 +1,86 @@
+{
+  "repository": "HockerAGI/hocker-node-agent",
+  "source": "Hocker One December 1 exact-head merged-PR inventory, revalidated 2026-12-08 UTC",
+  "branches": [
+    {
+      "branch": "chore/dependabot-default-labels-20260812",
+      "sha": "1fe8739591f96f9081f7619197ea6b8e3cdc2ce5",
+      "pr": 14
+    },
+    {
+      "branch": "codex/fix-production-audit-20260730",
+      "sha": "cd351020a820ad84f22b489464363a5b704ca5e5",
+      "pr": 1
+    },
+    {
+      "branch": "docs/continuity-2026-09-04",
+      "sha": "cecd7ace16d47118f85b803b4e806bc7d4b64818",
+      "pr": 22
+    },
+    {
+      "branch": "docs/continuity-post-main-2026-09-05",
+      "sha": "409f8494cbe7e45b1d4bf6231f8cd044494f3b91",
+      "pr": 23
+    },
+    {
+      "branch": "docs/physical-node-security-contract-20261114",
+      "sha": "19407a1ffdbc8eb2ecb56d928ea36f0408fbf938",
+      "pr": 41
+    },
+    {
+      "branch": "fix/agent-production-hardening-20260731",
+      "sha": "affe3c9bdd71af0218ad153cd897227cad11ffac",
+      "pr": 3
+    },
+    {
+      "branch": "fix/dotenv-quiet-bootstrap-20260814",
+      "sha": "24708f6e8ea06bacae64fff15476c1b4c5df052c",
+      "pr": 17
+    },
+    {
+      "branch": "fix/full-hardening-20260730",
+      "sha": "dc7c942bd7bdf663d85984537a5a4e263d40de21",
+      "pr": 2
+    },
+    {
+      "branch": "fix/node-supervisor-service-env-readiness-20261116",
+      "sha": "ea194808e951eacff64d7158e4d8870ac5c616fc",
+      "pr": 42
+    },
+    {
+      "branch": "fix/readiness-verified-heartbeat-20261113",
+      "sha": "62478971a96e89910d06d872f2fa6eee9a6b5e5d",
+      "pr": 40
+    },
+    {
+      "branch": "hardening/production-readiness-20260807",
+      "sha": "639a143643164c732fae1fcf14d9d175a3af7266",
+      "pr": 4
+    },
+    {
+      "branch": "security/node-zod-4-6-6-20261112",
+      "sha": "b92a5c5e549558cc148da05729bd0dbaf0b1e799",
+      "pr": 39
+    },
+    {
+      "branch": "test/compiled-runtime-smoke-20260811",
+      "sha": "7188849b5b49f2c4f51510d48efbf04446bfa8cd",
+      "pr": 13
+    },
+    {
+      "branch": "test/runtime-config-contract-20260811",
+      "sha": "1c0c11ac2473834d5a5d97de07c03432c9d5b748",
+      "pr": 12
+    },
+    {
+      "branch": "dependabot/github_actions/actions/setup-node-7.2.0",
+      "sha": "d961cde2bfd5eb0c9fc684479d702f44df8d9b6e",
+      "pr": 50
+    },
+    {
+      "branch": "dependabot/npm_and_yarn/supabase/supabase-js-2.120.0",
+      "sha": "ab02e70f59f0ec96e9fba5ff8417645bc6f9874c",
+      "pr": 49
+    }
+  ]
+}
