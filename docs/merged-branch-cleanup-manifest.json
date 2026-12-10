@@ -1,6 +1,6 @@
 {
   "repository": "HockerAGI/hocker-node-agent",
-  "source": "December 1 inventory and December 10 exact-head merged-PR reconciliation",
+  "source": "Exact merged PR heads and Owner-reviewed closed PR decisions, revalidated 2026-12-10 UTC",
   "branches": [
     {
       "branch": "chore/dependabot-default-labels-20260812",
@@ -91,6 +91,36 @@
       "branch": "ops/prune-merged-refs-20261208",
       "sha": "63aaf9f40757532f77a09f39996e0e63cb624927",
       "pr": 51
+    },
+    {
+      "branch": "ops/prune-four-exact-merged-20261210",
+      "sha": "c227aae9b53d5fab9d01ef68e30fda7a1ef2e418",
+      "pr": 52
+    },
+    {
+      "branch": "dependabot/npm_and_yarn/tsx-4.23.15",
+      "sha": "33f89cfc43b9244dd7f5df837304704db73e9858",
+      "pr": 37,
+      "kind": "closed",
+      "decisionComment": 6846958623,
+      "reason": "Optional developer tool update closed by Owner."
+    },
+    {
+      "branch": "dependabot/npm_and_yarn/types/node-26.6.6",
+      "sha": "254723625e5ad99ada356fd27bf7c9b1a76d452a",
+      "pr": 44,
+      "kind": "closed",
+      "decisionComment": 6938435800,
+      "replacementPr": 48,
+      "reason": "Superseded by merged typings update PR 48."
+    },
+    {
+      "branch": "dependabot/npm_and_yarn/dotenv-18.0.10",
+      "sha": "b2df26011fb18582092f6c458df94c9320114ce9",
+      "pr": 46,
+      "kind": "closed",
+      "decisionComment": 6938420241,
+      "reason": "Major dotenv parser change deferred pending host validation."
     }
   ]
 }
