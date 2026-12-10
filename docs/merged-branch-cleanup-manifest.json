@@ -1,6 +1,6 @@
 {
   "repository": "HockerAGI/hocker-node-agent",
-  "source": "Hocker One December 1 exact-head merged-PR inventory, revalidated 2026-12-08 UTC",
+  "source": "December 1 inventory and December 10 exact-head merged-PR reconciliation",
   "branches": [
     {
       "branch": "chore/dependabot-default-labels-20260812",
@@ -81,6 +81,16 @@
       "branch": "dependabot/npm_and_yarn/supabase/supabase-js-2.120.0",
       "sha": "ab02e70f59f0ec96e9fba5ff8417645bc6f9874c",
       "pr": 49
+    },
+    {
+      "branch": "dependabot/npm_and_yarn/supabase/supabase-js-2.119.2",
+      "sha": "93c7eee9a49041d5f436e596c81c1e2f6741a566",
+      "pr": 47
+    },
+    {
+      "branch": "ops/prune-merged-refs-20261208",
+      "sha": "63aaf9f40757532f77a09f39996e0e63cb624927",
+      "pr": 51
     }
   ]
 }
